@@ -1,4 +1,3 @@
-import utils.session
 stack =[]
 stack.append("Physics")
 stack.append("Math")
